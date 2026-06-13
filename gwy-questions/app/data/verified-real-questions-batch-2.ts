@@ -38,6 +38,8 @@ function make(seed: Seed): Question {
 
 const taxSource =
   "https://ahbxgwy.com/item/24092.html?displaymode=pc";
+const haiguanSource =
+  "https://ahbxgwy.com/item/24959.html?displaymode=pc";
 const railwaySource =
   "https://ahbxgwy.com/item/24959.html?displaymode=pc";
 
@@ -351,5 +353,115 @@ export const verifiedRealQuestionsBatch2: Question[] = [
     title: "请结合铁路公安岗位特点，谈谈你认为青年干部最需要具备的品质。",
     sourceName: "安徽博学教育公开回忆题：2025年3月17日铁路公安面试题",
     sourceUrl: railwaySource
+  }),
+  make({
+    id: "real-2025-haiguan-001",
+    year: 2025,
+    province: "国家",
+    type: "zonghefenxi",
+    difficulty: "hard",
+    title:
+      "某市市场调研机构围绕 00 后消费行为作了问卷报告，请你分析新生代消费观的特点，并结合对己、对人、对事、对社会谈谈看法。",
+    sourceName: "安徽博学教育公开回忆题：2025年2月25日海关系统面试题",
+    sourceUrl: haiguanSource
+  }),
+  make({
+    id: "real-2025-haiguan-002",
+    year: 2025,
+    province: "国家",
+    type: "zuzhiguanli",
+    difficulty: "hard",
+    title:
+      "学校举办大型比赛，需在下午 14:30 前将不同交通方式抵达的外地评委和临时车辆故障人员统筹安排到校，你会如何组织调度？",
+    sourceName: "安徽博学教育公开回忆题：2025年2月25日海关系统面试题",
+    sourceUrl: haiguanSource
+  }),
+  make({
+    id: "real-2025-haiguan-003",
+    year: 2025,
+    province: "国家",
+    type: "qingjingmoni",
+    difficulty: "medium",
+    title:
+      "新人小张因频繁向同事提问、借抄心得、觉得自己写稿子比前辈更好等表现被同事疏远，你作为好友会怎样劝说他？",
+    sourceName: "安徽博学教育公开回忆题：2025年2月25日海关系统面试题",
+    sourceUrl: haiguanSource
+  }),
+  make({
+    id: "real-2025-haiguan-004",
+    year: 2025,
+    province: "国家",
+    type: "zuzhiguanli",
+    difficulty: "medium",
+    title:
+      "你是社区负责人，周末要开展健康讲座、反诈骗宣传或居民微心愿征集活动，面对 50 名党员报名、天气下雨和你需兼做讲解的情况，你会如何选题并组织？",
+    sourceName: "安徽博学教育公开回忆题：2025年2月26日海关系统面试题",
+    sourceUrl: haiguanSource
+  }),
+  make({
+    id: "real-2025-haiguan-005",
+    year: 2025,
+    province: "国家",
+    type: "renjiguanxi",
+    difficulty: "hard",
+    title:
+      "重点技术人才小李工作能力强但性格急躁、不善协作，老刘想把他调到自己团队，领导让你作为老张去和老刘沟通，你会怎么说？",
+    sourceName: "安徽博学教育公开回忆题：2025年2月26日海关系统面试题",
+    sourceUrl: haiguanSource
+  }),
+  make({
+    id: "real-2025-haiguan-006",
+    year: 2025,
+    province: "国家",
+    type: "zonghefenxi",
+    difficulty: "medium",
+    title:
+      "《西北岁月》中有“要成为一束照亮别人的光”“对党忠诚”“坐在老百姓身边”“不怕牺牲”等台词，请你提炼中国共产党人的精神品质并选其一展开论述。",
+    sourceName: "安徽博学教育公开回忆题：2025年2月27日海关系统面试题",
+    sourceUrl: haiguanSource
+  }),
+  make({
+    id: "real-2025-haiguan-007",
+    year: 2025,
+    province: "国家",
+    type: "zuzhiguanli",
+    difficulty: "hard",
+    title:
+      "你将接手前任同事的学生工作，包括心理健康月、评奖评优、就业讲座和“最美大学生”评比等四项待办事项，你会怎样做好交办和推进？",
+    sourceName: "安徽博学教育公开回忆题：2025年2月27日海关系统面试题",
+    sourceUrl: haiguanSource
+  }),
+  make({
+    id: "real-2025-haiguan-008",
+    year: 2025,
+    province: "国家",
+    type: "yingjibian",
+    difficulty: "hard",
+    title:
+      "你是团队负责人，一边是主责主业正在推进，一边是市里创新创优任务获得领导支持启动，但团队成员因人手不足、加班压力大、部分人想利用身份退出等原因争论较大，你在例会上会如何回应并推进？",
+    sourceName: "安徽博学教育公开回忆题：2025年2月27日海关系统面试题",
+    sourceUrl: haiguanSource
+  }),
+  make({
+    id: "real-2025-haiguan-009",
+    year: 2025,
+    province: "国家",
+    type: "ziworenzhi",
+    difficulty: "medium",
+    title:
+      "海关新入关公务员已具备政治理论素养和业务实操能力，请你再补充三项关键能力，并对五项能力进行占比赋分、说明理由。",
+    sourceName: "安徽博学教育公开回忆题：2025年2月28日海关系统面试题",
+    sourceUrl: haiguanSource
+  }),
+  make({
+    id: "real-2025-haiguan-010",
+    year: 2025,
+    province: "国家",
+    type: "zuzhiguanli",
+    difficulty: "hard",
+    title:
+      "你是刚到新科室的新人，面对业务学习汇报、电视台宣传拍摄、办公楼改造工程、“青年讲清廉”演讲赛预赛等四项工作，请你说明重点难点并制定月度计划。",
+    sourceName: "安徽博学教育公开回忆题：2025年2月28日海关系统面试题",
+    sourceUrl: haiguanSource
   })
 ];
