@@ -4,7 +4,7 @@ import { typeMetas } from "@/lib/question-utils";
 
 describe("expanded question bank", () => {
   it("only exposes verified real recalled questions with sources and original answers", () => {
-    expect(questions.length).toBeGreaterThanOrEqual(50);
+    expect(questions.length).toBeGreaterThanOrEqual(60);
     expect(
       questions.every(
         (question) =>
@@ -39,5 +39,16 @@ describe("expanded question bank", () => {
     const ids = questions.map((question) => question.id);
 
     expect(new Set(ids).size).toBe(ids.length);
+  });
+
+  it("keeps the bank balanced across all six interview question types", () => {
+    const types = new Set(questions.map((question) => question.type));
+
+    expect(types).toEqual(new Set(typeMetas.map((type) => type.slug)));
+  });
+
+  it("includes the latest public batch in the aggregated question list", () => {
+    expect(questions.some((question) => question.id === "real-2024-haiguan-007")).toBe(true);
+    expect(questions.some((question) => question.id === "real-2024-haiguan-016")).toBe(true);
   });
 });
