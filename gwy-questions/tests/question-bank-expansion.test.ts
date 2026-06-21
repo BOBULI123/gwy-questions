@@ -4,7 +4,7 @@ import { typeMetas } from "@/lib/question-utils";
 
 describe("expanded question bank", () => {
   it("only exposes verified real recalled questions with sources and original answers", () => {
-    expect(questions.length).toBeGreaterThanOrEqual(60);
+    expect(questions.length).toBeGreaterThanOrEqual(70);
     expect(
       questions.every(
         (question) =>
@@ -48,7 +48,7 @@ describe("expanded question bank", () => {
   });
 
   it("includes the latest public batch in the aggregated question list", () => {
-    expect(questions.some((question) => question.id === "real-2024-haiguan-007")).toBe(true);
-    expect(questions.some((question) => question.id === "real-2024-haiguan-016")).toBe(true);
+    expect(questions.some((question) => question.id === "real-2025-water-005")).toBe(true);
+    expect(questions.some((question) => question.id === "real-2025-haiguan-016")).toBe(true);
   });
 });
