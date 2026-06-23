@@ -8,7 +8,7 @@ export type QuestionType =
 
 export type Difficulty = "easy" | "medium" | "hard";
 
-export type QuestionOrigin = "verified_recall";
+export type QuestionOrigin = "verified_recall" | "simulated";
 
 export type Question = {
   id: string;

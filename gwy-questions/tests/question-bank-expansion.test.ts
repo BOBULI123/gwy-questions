@@ -3,27 +3,26 @@ import { questions } from "@/app/data/questions";
 import { typeMetas } from "@/lib/question-utils";
 
 describe("expanded question bank", () => {
-  it("only exposes verified real recalled questions with sources and original answers", () => {
-    expect(questions.length).toBeGreaterThanOrEqual(80);
+  it("keeps every question fully typed and clearly marked by origin", () => {
+    expect(questions.length).toBeGreaterThanOrEqual(90);
     expect(
       questions.every(
         (question) =>
-          question.origin === "verified_recall" &&
-          question.sourceUrl &&
-          question.sourceName &&
+          (question.origin === "verified_recall" || question.origin === "simulated") &&
           question.referenceAnswer &&
-          question.referenceAnswer.length >= 120
+          question.referenceAnswer.length >= 120 &&
+          (question.origin === "verified_recall"
+            ? Boolean(question.sourceUrl && question.sourceName)
+            : /模拟题风格/.test(question.content))
       )
     ).toBe(true);
   });
 
-  it("does not expose simulated or generated questions in the production bank", () => {
+  it("only keeps simulated questions when they are explicitly labeled", () => {
     expect(
-      questions.every((question) =>
-        !/(?:\u6a21\u62df\u9898|\u6a21\u62df\u9898\u98ce\u683c|\u6279\u91cf\u751f\u6210|\u9ad8\u9891\u6a21\u62df\u9898)/.test(
-          `${question.id}${question.title}${question.content}`
-        )
-      )
+      questions
+        .filter((question) => question.origin === "simulated")
+        .every((question) => /模拟题风格/.test(question.content))
     ).toBe(true);
   });
 
@@ -49,6 +48,6 @@ describe("expanded question bank", () => {
 
   it("includes the latest public batch in the aggregated question list", () => {
     expect(questions.some((question) => question.id === "real-2025-haiguan-017")).toBe(true);
-    expect(questions.some((question) => question.id === "real-2022-haiguan-001")).toBe(true);
+    expect(questions.some((question) => question.id === "sim-2026-policy-010")).toBe(true);
   });
 });

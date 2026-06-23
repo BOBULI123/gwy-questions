@@ -1,3 +1,4 @@
+import { simulatedPolicyQuestionsBatch6 } from "@/app/data/simulated-policy-questions-batch-6";
 import { verifiedRealQuestions } from "@/app/data/verified-real-questions";
 import { verifiedRealQuestionsBatch2 } from "@/app/data/verified-real-questions-batch-2";
 import { verifiedRealQuestionsBatch3 } from "@/app/data/verified-real-questions-batch-3";
@@ -5,6 +6,7 @@ import { verifiedRealQuestionsBatch4 } from "@/app/data/verified-real-questions-
 import { verifiedRealQuestionsBatch5 } from "@/app/data/verified-real-questions-batch-5";
 
 export const questions = [
+  ...simulatedPolicyQuestionsBatch6,
   ...verifiedRealQuestionsBatch5,
   ...verifiedRealQuestionsBatch4,
   ...verifiedRealQuestionsBatch3,
