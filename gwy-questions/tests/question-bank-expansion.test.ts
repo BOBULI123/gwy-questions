@@ -4,7 +4,7 @@ import { typeMetas } from "@/lib/question-utils";
 
 describe("expanded question bank", () => {
   it("keeps every question fully typed and clearly marked by origin", () => {
-    expect(questions.length).toBeGreaterThanOrEqual(150);
+    expect(questions.length).toBeGreaterThanOrEqual(160);
     expect(
       questions.every(
         (question) =>
@@ -48,6 +48,6 @@ describe("expanded question bank", () => {
 
   it("includes the latest public batch in the aggregated question list", () => {
     expect(questions.some((question) => question.id === "real-2025-haiguan-017")).toBe(true);
-    expect(questions.some((question) => question.id === "sim-2026-policy-070")).toBe(true);
+    expect(questions.some((question) => question.id === "sim-2026-policy-080")).toBe(true);
   });
 });
